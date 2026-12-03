@@ -38,9 +38,9 @@ export const TodayOverview: React.FC = () => {
           <h2 className="text-[16px]/[20px] font-medium">Wind Status</h2>
 
           <img
-            className="h-[65px] object-contain object-left"
+            className="h-[65px] object-contain object-center"
             src="images/wind-status.svg"
-            alt=""
+            alt="Wind status icon"
           />
 
           <span className="font-normal">{windSpeed?.toFixed(1)} km/h</span>
@@ -50,9 +50,9 @@ export const TodayOverview: React.FC = () => {
           <h2 className="text-[16px]/[20px] font-medium">UV Index</h2>
 
           <img
-            className="h-[65px] object-contain object-left"
+            className="h-[65px] object-contain object-center"
             src="images/pressure.svg"
-            alt=""
+            alt="Pressure icon"
           />
 
           <span className="font-normal">
@@ -74,9 +74,9 @@ export const TodayOverview: React.FC = () => {
           <h2 className="text-[16px]/[20px] font-medium">Humidity</h2>
 
           <img
-            className="h-[65px] object-contain object-left"
+            className="h-[65px] object-contain object-center"
             src={`weather-icons/${weatherPicture}`}
-            alt=""
+            alt={`${weatherPicture} icon`}
           />
 
           <span className="font-normal">{humidity}%</span>
@@ -88,9 +88,9 @@ export const TodayOverview: React.FC = () => {
           </h2>
 
           <img
-            className="h-[65px] object-contain object-left"
+            className="h-[65px] object-contain object-center"
             src="images/visibility.svg"
-            alt=""
+            alt="Visibility icon"
           />
 
           <span className="font-normal overview-text-primary">
