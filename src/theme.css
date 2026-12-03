@@ -1,0 +1,265 @@
+[data-theme="light"] {
+  --app-bg: #f4f7fa;
+  --app-text: #1b1b1d;
+
+  --header-text: #1b1b1d;
+  --header-icon: #526879;
+  --header-search-bg: #ffffff;
+  --header-search-text: #1b1b1d;
+  --header-search-border: #e1e8ee;
+  --header-button-bg: #ffffff;
+  --header-button-border: #dce4eb;
+
+  --day-card-bg: #ffffff;
+  --day-card-border: #e6ebf0;
+  --day-text-primary: #1b1b1d;
+  --day-text-secondary: #8293a1;
+  --day-selected-bg: #e7f2fb;
+  --day-selected-header: #d5e9f8;
+
+  --overview-card: #ffffff;
+  --overvies-text-primary: #1b1b1d;
+
+  --city-card: #fff;
+  --city-text-primary: #1b1b1d;
+  --city-text-secondary: #8293a1;
+
+  --weather-bars-fill-primary: #1b1b1d;
+  --weather-bars-text-primary: #1b1b1d;
+  --weather-bars: transparent;
+
+  --error-text: #1b1b1d;
+}
+
+[data-theme="dark"] {
+  --app-bg: #111015;
+  --app-text: #ededed;
+
+  --header-text: #ededed;
+  --header-icon: #ededed;
+  --header-search-bg: #1b1b1d;
+  --header-search-text: #ededed;
+  --header-search-border: #1b1b1d;
+  --header-button-bg: #1b1b1d;
+  --header-button-border: #777777;
+
+  --day-card-bg: #1b1b1d;
+  --day-card-border: transparent;
+  --day-text-primary: #ededed;
+  --day-text-secondary: #777777;
+  --day-selected-bg: #bbd7ec;
+  --day-selected-header: #aecadf;
+
+  --overview-card: #1b1b1d;
+  --overvies-text-primary: #fff;
+
+  --city-card: #1b1b1d;
+  --city-text-primary: #ededed;
+  --city-text-secondary: #777777;
+
+  --weather-bars-fill-primary: #fff;
+  --weather-bars-text-primary: #fff;
+  --weather-bars: #fff;
+
+  --error-text: #fff;
+}
+
+.app {
+  background-color: var(--app-bg);
+  color: var(--app-text);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.header {
+  color: var(--header-text);
+}
+
+.header-text {
+  color: var(--header-text);
+}
+
+.header-icon {
+  color: var(--header-icon);
+}
+
+.header-search {
+  background-color: var(--header-search-bg);
+  color: var(--header-search-text);
+  border: 1px solid var(--header-search-border);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.header-search::placeholder {
+  color: var(--header-search-text);
+}
+
+.header-search:-webkit-autofill,
+.header-search:-webkit-autofill:hover,
+.header-search:-webkit-autofill:focus,
+.header-search:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--header-search-bg) inset !important;
+  -webkit-text-fill-color: var(--header-search-text) !important;
+  caret-color: var(--header-search-text);
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+.header-theme-button {
+  background-color: var(--header-button-bg);
+  border-color: var(--header-button-border);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.header-theme-circle {
+  transition:
+    left 0.2s ease,
+    right 0.2s ease;
+}
+
+.day-compact {
+  transition: background-color 0.2s ease;
+}
+
+[data-theme="light"] .day-compact {
+  background-color: var(--day-card-bg);
+  border: 1px solid var(--day-card-border);
+  box-shadow: 0 4px 15px rgba(35, 55, 75, 0.07);
+}
+
+[data-theme="dark"] .day-compact {
+  background-color: var(--day-card-bg);
+  border: 1px solid transparent;
+}
+
+[data-theme="light"] .day-selected {
+  background-color: var(--day-selected-bg);
+  box-shadow: 0 5px 18px rgba(35, 55, 75, 0.09);
+}
+
+[data-theme="dark"] .day-selected {
+  background-color: var(--day-selected-bg);
+  box-shadow: 0 5px 18px rgba(35, 55, 75, 0.09);
+}
+
+[data-theme="light"] .day-selected-header {
+  background-color: var(--day-selected-header);
+}
+
+[data-theme="dark"] .day-selected-header {
+  background-color: var(--day-selected-header);
+}
+
+.day-text-primary {
+  color: var(--day-text-primary);
+}
+
+.day-text-secondary {
+  color: var(--day-text-secondary);
+}
+
+[data-theme="dark"] .day-selected .day-text-primary {
+  color: #0f0f11;
+}
+
+[data-theme="dark"] .day-selected .day-text-secondary {
+  color: #4f5658;
+}
+
+[data-theme="light"] .day-selected .day-text-primary {
+  color: #263746;
+}
+
+[data-theme="light"] .day-selected .day-text-secondary {
+  color: #647b8d;
+}
+
+[data-theme="light"] .days-navigation-tab {
+  color: #818b94;
+}
+
+[data-theme="light"] .days-navigation-tab-active {
+  color: #263746;
+}
+
+[data-theme="dark"] .days-navigation-tab {
+  color: #818085;
+}
+
+[data-theme="dark"] .days-navigation-tab-active {
+  color: #ffffff;
+}
+
+[data-theme="light"] .overview-card {
+  background-color: var(--overview-card);
+  box-shadow: 0 5px 18px rgba(35, 55, 75, 0.09);
+}
+
+[data-theme="dark"] .overview-card {
+  background-color: var(--overview-card);
+}
+
+[data-theme="light"] .overview-text-primary {
+  color: var(--overvies-text-primary);
+}
+
+[data-theme="light"] .city-card {
+  background-color: var(--city-card);
+  box-shadow: 0 5px 18px rgba(35, 55, 75, 0.09);
+}
+
+[data-theme="dark"] .city-card {
+  background-color: var(--city-card);
+}
+
+[data-theme="light"] .card-primary-text {
+  color: var(--city-text-primary);
+}
+
+[data-theme="dark"] .card-primary-text {
+  color: var(--city-text-primary);
+}
+
+[data-theme="light"] .card-secondary-text {
+  color: var(--city-text-secondary);
+}
+
+[data-theme="dark"] .card-secondary-text {
+  color: var(--city-text-secondary);
+}
+
+[data-theme="light"] .weather-bars-primary-fill {
+  fill: var(--weather-bars-fill-primary);
+}
+
+[data-theme="dark"] .weather-bars-primary-fill {
+  fill: var(--weather-bars-fill-primary);
+}
+
+[data-theme="light"] .weather-bars-text-primary {
+  color: var(--weather-bars-text-primary);
+}
+
+[data-theme="dark"] .weather-bars-text-primary {
+  color: var(--weather-bars-text-primary);
+}
+
+[data-theme="light"] .weather-bars {
+  background-color: var(--weather-bars);
+}
+
+[data-theme="dark"] .weather-bars {
+  background-color: transparent;
+}
+
+[data-theme="light"] .error-text {
+  color: var(--error-text);
+}
+
+[data-theme="dark"] .error-text {
+  color: var(--error-text);
+}

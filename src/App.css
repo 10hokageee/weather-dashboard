@@ -1,0 +1,111 @@
+@import url("./theme.css");
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.header {
+  width: 100%;
+}
+
+.header-search {
+  max-width: 100%;
+  min-width: 0;
+  outline: none;
+}
+
+.header-search:focus {
+  border-color: #7cc0ff;
+}
+
+.day-compact,
+.day-selected {
+  flex-shrink: 0;
+}
+
+.city-card {
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.city-card:active {
+  transform: scale(0.98);
+}
+
+.days-navigation-tab {
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.weather-bars {
+  width: 100%;
+}
+
+.weather-bars svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+@media (max-width: 639px) {
+  .header {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .day-selected {
+    max-width: 230px;
+  }
+
+  .day-compact {
+    width: 76px;
+  }
+
+  .overview-card {
+    min-width: 0;
+  }
+
+  .weather-bars {
+    max-width: 100%;
+  }
+}
+
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .header {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .overview-card {
+    min-width: 0;
+  }
+}
+
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .overview-card {
+    min-width: 0;
+  }
+}
