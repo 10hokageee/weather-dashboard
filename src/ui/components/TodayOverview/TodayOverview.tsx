@@ -39,7 +39,7 @@ export const TodayOverview: React.FC = () => {
 
           <img
             className="h-[65px] object-contain object-left"
-            src="/images/wind-status.svg"
+            src="images/wind-status.svg"
             alt=""
           />
 
@@ -51,7 +51,7 @@ export const TodayOverview: React.FC = () => {
 
           <img
             className="h-[65px] object-contain object-left"
-            src="/images/pressure.svg"
+            src="images/pressure.svg"
             alt=""
           />
 
@@ -65,7 +65,7 @@ export const TodayOverview: React.FC = () => {
             Explore global map of wind weather and ocean condition
           </p>
 
-          <a className="text-lg sm:text-[24px]/[29px] text-[#0F0F11] px-8 sm:px-12 py-4 sm:py-6.25 rounded-[15px] bg-[#D9D9D9] z-10 text-center">
+          <a className="text-lg sm:text-[24px]/[29px] text-[#0F0F11] px-8 sm:px-12 py-4 sm:py-6.25 rounded-[15px] bg-[#D9D9D9] z-10 text-center cursor-pointer">
             GET STARTED
           </a>
         </li>
@@ -75,7 +75,7 @@ export const TodayOverview: React.FC = () => {
 
           <img
             className="h-[65px] object-contain object-left"
-            src={`/weather-icons/${weatherPicture}`}
+            src={`weather-icons/${weatherPicture}`}
             alt=""
           />
 
@@ -89,7 +89,7 @@ export const TodayOverview: React.FC = () => {
 
           <img
             className="h-[65px] object-contain object-left"
-            src="/images/visibility.svg"
+            src="images/visibility.svg"
             alt=""
           />
 
